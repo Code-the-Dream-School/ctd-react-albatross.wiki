@@ -61,7 +61,7 @@ This lesson will teach you the following:
 - [ ] Pass `setNewTodo` as a callback handler prop named `onAddTodo` to the `AddTodoForm` component
 - [ ] Open `/src/AddTodoForm.js`
 - [ ] Add `props` as a parameter in the `AddTodoForm` function
-- [ ] Inside the `handleAddTodo` function, invoke the `onAddTodo` callback prop and pass `newTodo` as an argument
+- [ ] Inside the `handleAddTodo` function, invoke the `onAddTodo` callback prop and pass `todoTitle` as an argument
 - [ ] View your application in browser
 - [ ] Enter a value in the text input and submit the form
     - [ ] Verify that the value you entered is visible beneath the form
